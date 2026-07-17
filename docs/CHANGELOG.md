@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+- [新功能] 新增“如意金股”原创 Logo、全尺寸 Icon 与 Web 品牌组件，统一浏览器图标、侧边栏和登录页展示
+
 - [文档] 新增常用金融数据爬取源说明，整理结构化行情、公告、新闻、RSS 与浏览器自动化的接入状态、推荐组合和合规边界
 - [文档] 新增 Tushare 接口与项目应用说明，并提供北科大课程综合示例，覆盖日线、复权、每日指标、权限降级和安全 Token 配置
 - [测试] 新增 Web 全页面 Playwright 验收：统一检查路由、核心元素、控制台、页面异常与失败 API，并在通过后输出脱敏截图及 JSON 报告

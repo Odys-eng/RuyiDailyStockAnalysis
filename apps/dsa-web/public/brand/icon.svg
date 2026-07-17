@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">如意金股图标</title>
+  <desc id="desc">如意云头连接向右上方的金融走势，并以节点表达 AI 量化分析</desc>
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="#101828"/>
+  <circle cx="145" cy="295" r="82" fill="#E5484D"/>
+  <circle cx="205" cy="260" r="70" fill="#E5484D"/>
+  <circle cx="240" cy="315" r="62" fill="#E5484D"/>
+  <rect x="108" y="286" width="158" height="104" rx="52" fill="#E5484D"/>
+  <circle cx="163" cy="303" r="31" fill="#101828"/>
+  <path d="M166 370c61 8 105-12 142-57l91-111" fill="none" stroke="#F5B942" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m375 179 72-31-13 77Z" fill="#F5B942"/>
+  <circle cx="264" cy="342" r="12" fill="#FFF"/>
+  <circle cx="331" cy="285" r="12" fill="#FFF"/>
+</svg>

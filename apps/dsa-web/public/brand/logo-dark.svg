@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 256" role="img" aria-labelledby="title desc">
+  <title id="title">如意金股</title>
+  <desc id="desc">RuyiDailyStockAnalysis 深色主题品牌 Logo，作者张大鹏</desc>
+  <g transform="translate(0 0) scale(.5)">
+    <rect x="32" y="32" width="448" height="448" rx="112" fill="#101828" stroke="#344054" stroke-width="8"/>
+    <circle cx="145" cy="295" r="82" fill="#F05A5F"/>
+    <circle cx="205" cy="260" r="70" fill="#F05A5F"/>
+    <circle cx="240" cy="315" r="62" fill="#F05A5F"/>
+    <rect x="108" y="286" width="158" height="104" rx="52" fill="#F05A5F"/>
+    <circle cx="163" cy="303" r="31" fill="#101828"/>
+    <path d="M166 370c61 8 105-12 142-57l91-111" fill="none" stroke="#F7C65B" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m375 179 72-31-13 77Z" fill="#F7C65B"/>
+    <circle cx="264" cy="342" r="12" fill="#FFF"/>
+    <circle cx="331" cy="285" r="12" fill="#FFF"/>
+  </g>
+  <text x="300" y="116" fill="#F9FAFB" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="80" font-weight="700">如意金股</text>
+  <text x="304" y="174" fill="#D0D5DD" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="600">RuyiDailyStockAnalysis</text>
+</svg>

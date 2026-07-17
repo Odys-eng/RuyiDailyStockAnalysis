@@ -28,6 +28,45 @@ describe('LoginPage', () => {
     useSearchParamsMock.mockReturnValue([new URLSearchParams('redirect=%2Fsettings')]);
   });
 
+  it('renders the fixed product brand', () => {
+    useAuthMock.mockReturnValue({
+      login: vi.fn(),
+      passwordSet: true,
+      setupState: 'enabled',
+    });
+
+    render(<LoginPage />);
+
+    expect(screen.getByText('如意金股')).toBeInTheDocument();
+    expect(screen.getByText('RuyiDailyStockAnalysis')).toBeInTheDocument();
+  });
+
+  it('renders the fixed product brand', () => {
+    useAuthMock.mockReturnValue({
+      login: vi.fn(),
+      passwordSet: true,
+      setupState: 'enabled',
+    });
+
+    render(<LoginPage />);
+
+    expect(screen.getByText('如意金股')).toBeInTheDocument();
+    expect(screen.getByText('RuyiDailyStockAnalysis')).toBeInTheDocument();
+  });
+
+  it('renders the fixed product brand', () => {
+    useAuthMock.mockReturnValue({
+      login: vi.fn(),
+      passwordSet: true,
+      setupState: 'enabled',
+    });
+
+    render(<LoginPage />);
+
+    expect(screen.getByText('如意金股')).toBeInTheDocument();
+    expect(screen.getByText('RuyiDailyStockAnalysis')).toBeInTheDocument();
+  });
+
   it('blocks first-time setup when confirmation does not match', async () => {
     const login = vi.fn();
     useAuthMock.mockReturnValue({

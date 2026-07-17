@@ -35,6 +35,24 @@ beforeAll(() => {
 });
 
 describe('Shell', () => {
+  it('collapses and expands the desktop brand rail', () => {
+    render(
+      <MemoryRouter initialEntries={['/']}>
+        <ThemeProvider>
+          <Shell>
+            <div>page content</div>
+          </Shell>
+        </ThemeProvider>
+      </MemoryRouter>
+    );
+
+    expect(screen.getByText('如意金股')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: '折叠侧边栏' }));
+    expect(screen.queryByText('如意金股')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: '展开侧边栏' }));
+    expect(screen.getByText('如意金股')).toBeInTheDocument();
+  });
+
   it.skip('renders navigation, theme toggle and completion badge', () => {
     render(
       <MemoryRouter initialEntries={['/chat']}>

@@ -36,6 +36,60 @@ vi.mock('../../theme/ThemeToggle', () => ({
 }));
 
 describe('SidebarNav', () => {
+  it('renders the full brand when expanded and icon-only brand when collapsed', () => {
+    const { rerender } = render(
+      <MemoryRouter initialEntries={['/']}>
+        <SidebarNav />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByText('如意金股')).toBeInTheDocument();
+    expect(screen.getByText('RuyiDailyStockAnalysis')).toBeInTheDocument();
+
+    rerender(
+      <MemoryRouter initialEntries={['/']}>
+        <SidebarNav collapsed />
+      </MemoryRouter>,
+    );
+    expect(screen.queryByText('如意金股')).not.toBeInTheDocument();
+  });
+
+  it('renders the full brand when expanded and icon-only brand when collapsed', () => {
+    const { rerender } = render(
+      <MemoryRouter initialEntries={['/']}>
+        <SidebarNav />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByText('如意金股')).toBeInTheDocument();
+    expect(screen.getByText('RuyiDailyStockAnalysis')).toBeInTheDocument();
+
+    rerender(
+      <MemoryRouter initialEntries={['/']}>
+        <SidebarNav collapsed />
+      </MemoryRouter>,
+    );
+    expect(screen.queryByText('如意金股')).not.toBeInTheDocument();
+  });
+
+  it('renders the full brand when expanded and icon-only brand when collapsed', () => {
+    const { rerender } = render(
+      <MemoryRouter initialEntries={['/']}>
+        <SidebarNav />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByText('如意金股')).toBeInTheDocument();
+    expect(screen.getByText('RuyiDailyStockAnalysis')).toBeInTheDocument();
+
+    rerender(
+      <MemoryRouter initialEntries={['/']}>
+        <SidebarNav collapsed />
+      </MemoryRouter>,
+    );
+    expect(screen.queryByText('如意金股')).not.toBeInTheDocument();
+  });
+
   it('hides the screening navigation item while AlphaSift is disabled', () => {
     mockGetAlphaSiftStatus.mockResolvedValueOnce({ enabled: false, available: false, installSpecIsDefault: false });
 
