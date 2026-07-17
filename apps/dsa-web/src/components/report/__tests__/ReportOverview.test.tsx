@@ -19,6 +19,17 @@ const baseSummary = {
 };
 
 describe('ReportOverview', () => {
+  it('uses the wide-screen layout contract', () => {
+    render(<ReportOverview meta={baseMeta} summary={baseSummary} />);
+
+    expect(screen.getByTestId('report-overview-grid')).toHaveClass(
+      'grid-cols-1',
+      'lg:grid-cols-[minmax(0,1fr)_18rem]',
+    );
+    expect(screen.getByTestId('report-overview-main')).toHaveClass('min-w-0');
+    expect(screen.getByTestId('report-overview-metrics')).toHaveClass('min-w-0');
+  });
+
   it('renders final market phase and partial-bar labels from report metadata', () => {
     render(
       <ReportOverview

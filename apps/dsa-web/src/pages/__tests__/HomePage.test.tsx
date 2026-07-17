@@ -235,7 +235,7 @@ describe('HomePage', () => {
     });
   });
 
-  it('renders the dashboard workspace and auto-loads the first report', async () => {
+  it('renders the dashboard workspace and follows the wide-screen layout contract', async () => {
     vi.mocked(historyApi.getList).mockResolvedValue({
       total: 1,
       page: 1,
@@ -256,11 +256,13 @@ describe('HomePage', () => {
 
     const dashboard = await screen.findByTestId('home-dashboard');
     expect(dashboard).toBeInTheDocument();
-    expect(dashboard.className).toContain('h-[calc(100vh-5rem)]');
-    expect(dashboard.className).toContain('lg:h-[calc(100vh-2rem)]');
+    expect(dashboard).toHaveClass('h-full', 'min-h-0', 'min-w-0', 'overflow-hidden');
     expect(dashboard.firstElementChild?.className).toContain('min-h-0');
     expect(dashboard.querySelector('.flex-1.flex.min-h-0.overflow-hidden')).toBeTruthy();
-    expect(screen.getByTestId('home-dashboard-scroll')).toBeInTheDocument();
+    expect(screen.getByTestId('home-dashboard-header')).toHaveClass('h-16');
+    expect(screen.getByTestId('home-workspace-sidebar')).toHaveClass('w-72');
+    expect(screen.getByTestId('home-dashboard-scroll')).toHaveClass('overflow-y-auto', 'overflow-x-hidden');
+    expect(screen.getByTestId('home-dashboard-scroll')).not.toHaveClass('overflow-x-auto');
     expect(screen.getByPlaceholderText('输入股票代码或名称，如 600519、贵州茅台、AAPL')).toBeInTheDocument();
     expect(await screen.findByText('趋势维持强势')).toBeInTheDocument();
     expect(

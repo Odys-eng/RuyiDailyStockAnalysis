@@ -1,9 +1,15 @@
 <div align="center">
 
-# 📈 如意每日金股分析系统（RuyiDailyStockAnalysis）
+<img src="docs/assets/dsa_vi/icon-128.png" alt="如意金股 Logo" width="96" height="96">
 
-[![GitHub stars](https://img.shields.io/github/stars/ZhuLinsen/daily_stock_analysis?style=social)](https://github.com/ZhuLinsen/daily_stock_analysis/stargazers)
-[![CI](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml)
+# 如意金股
+
+**RuyiDailyStockAnalysis**
+
+作者：**张大鹏**
+
+[![GitHub stars](https://img.shields.io/github/stars/Odys-eng/RuyiDailyStockAnalysis?style=social)](https://github.com/Odys-eng/RuyiDailyStockAnalysis/stargazers)
+[![CI](https://github.com/Odys-eng/RuyiDailyStockAnalysis/actions/workflows/ci.yml/badge.svg)](https://github.com/Odys-eng/RuyiDailyStockAnalysis/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Ready-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
@@ -20,6 +26,23 @@
 简体中文 | [English](docs/README_EN.md) | [繁體中文](docs/README_CHT.md)
 
 </div>
+
+## 当前项目状态
+
+本仓库基于开源项目 `daily_stock_analysis` 持续二次开发，当前对外品牌为“如意金股”。系统覆盖股票数据采集、技术指标与资讯聚合、AI 量化分析、结构化报告、Agent 问答、复盘、告警和多渠道通知。
+
+| 领域 | 当前状态 |
+|------|------|
+| 品牌与界面 | 已统一 Logo、Icon、浏览器标题、侧边栏和登录页；Web 支持深浅主题及 2560×1440 宽屏布局 |
+| 分析工作台 | 首页覆盖任务、自选、历史报告、AI 建议、完整报告和运行诊断；页面外层锁定，内容区独立滚动 |
+| AI 能力 | 通过 LiteLLM Channels 接入 OpenAI 兼容平台、Gemini、Claude、Ollama 等；模型与密钥均由环境配置决定 |
+| 数据源 | 支持 Tushare、TickFlow、AkShare、Baostock、YFinance、Longbridge 等，并提供超时、缓存和 fallback |
+| 分析输出 | LLM 负责分析、Agent 推理、复盘和问答；报告层主要渲染结构化分析结果与诊断证据 |
+| 工程状态 | 前端定向测试、ESLint、正式构建、API 健康检查及 Chromium 页面检查均已通过 |
+
+核心流程：`行情/财务/新闻 -> 数据标准化 -> 技术与上下文分析 -> LLM/Agent -> 结构化报告 -> Web/通知`。
+
+配置模型请参考 [LLM 配置指南](docs/LLM_CONFIG_GUIDE.md)，数据源、通知、部署和故障排查请参考 [完整指南](docs/full-guide.md)。
 
 ## 💖 赞助商 (Sponsors)
 <div align="center">
@@ -153,7 +176,8 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/ZhuLinsen/daily_stock_analysis.git && cd daily_stock_analysis
+git clone git@github.com:Odys-eng/RuyiDailyStockAnalysis.git
+cd RuyiDailyStockAnalysis
 
 # 安装依赖
 pip install -r requirements.txt
@@ -236,8 +260,8 @@ python main.py --serve-only
 Web 工作台提供配置管理、任务监控、手动分析、历史报告、完整 Markdown 报告、Agent 问股、回测、持仓管理、智能导入和浅色 / 深色主题。启动方式：
 
 ```bash
-python main.py --webui
-python main.py --webui-only
+python main.py --serve
+python main.py --serve-only
 ```
 
 访问 `http://127.0.0.1:8000` 即可使用。认证、智能导入、搜索补全、历史报告复制、云服务器访问等细节见 [本地 WebUI 管理界面](docs/full-guide.md#本地-webui-管理界面)。

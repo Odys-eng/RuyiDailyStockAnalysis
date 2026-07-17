@@ -43,6 +43,9 @@
   --input: 217 28% 84%;
   --ring: 193 100% 43%;
   --radius: 1rem;
+  --layout-page-gutter-inline: clamp(1rem, 1.5vw, 2rem);
+  --layout-page-gutter-block-start: 1rem;
+  --layout-page-gutter-block-end: 2rem;
   --elevated: 0 0% 100%;
   --hover: 214 29% 90%;
   --secondary-text: 224 18% 28%;
@@ -582,6 +585,13 @@
 }
 
 @layer components {
+
+  .app-page {
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-block: var(--layout-page-gutter-block-start) var(--layout-page-gutter-block-end);
+    padding-inline: var(--layout-page-gutter-inline);
+  }
 
   /* ============ Title Styles ============ */
   .title-gradient {

@@ -35,6 +35,22 @@ beforeAll(() => {
 });
 
 describe('Shell', () => {
+  it('uses the wide-screen layout contract', () => {
+    render(
+      <MemoryRouter initialEntries={['/']}>
+        <ThemeProvider>
+          <Shell>
+            <div>page content</div>
+          </Shell>
+        </ThemeProvider>
+      </MemoryRouter>
+    );
+
+    expect(screen.getByTestId('shell-root')).toHaveClass('h-dvh', 'w-full', 'overflow-hidden');
+    expect(screen.getByTestId('shell-desktop-nav')).toHaveClass('w-[136px]');
+    expect(screen.getByTestId('shell-content')).toHaveClass('h-full', 'min-h-0', 'min-w-0', 'overflow-hidden');
+  });
+
   it('collapses and expands the desktop brand rail', () => {
     render(
       <MemoryRouter initialEntries={['/']}>
